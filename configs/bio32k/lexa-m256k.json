@@ -1,0 +1,40 @@
+{
+  "method": "lexa",
+  "model": "Qwen/Qwen3-0.6B-Base",
+  "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "seed": 42,
+  "data": "data/bio/bio33332/stream/train.jsonl",
+  "validation_data": "data/bio/bio33332/stream/dev.jsonl",
+  "max_length": 256,
+  "global_batch": 512,
+  "micro_batch": 128,
+  "max_microbatch_tokens": 27008,
+  "microbatch_length_bucketing": true,
+  "activation_checkpointing": false,
+  "epochs": 10,
+  "steps": 5210,
+  "dense_lr": 0.0003,
+  "special_token_ids": [151644, 151645, 151667, 151668],
+  "validation": {
+    "interval_steps": 521,
+    "batch_size": 32,
+    "max_batch_tokens": 8192
+  },
+  "eval_snapshot_steps": [5210],
+  "attention_implementation": "flash_attention_2",
+  "bank": "data/bio/bio33332/banks/k262144-o3-L.json",
+  "capacity": 262144,
+  "rank": 16,
+  "bank_lr": 0.003,
+  "lexical_storage": "cpu",
+  "token_canonicalization": {
+    "version": "token-canonical-lower-ws-v1",
+    "map_path": "data/bio/maps/token-canonical-lower-ws-v1.json",
+    "map_sha256": "42894454f68855b5f4a6d65d8cf288ca145ac83866a4ba908895a7929af0134d"
+  },
+  "eval": {
+    "data": "data/bio/bio33332/full-qa-v1/panel.jsonl",
+    "shards": 2,
+    "batch_size": 512
+  }
+}

@@ -1,0 +1,103 @@
+{
+ "note": "scores.json written by the reported Bio scorer on the synthetic predictions in test_eval_bio.py",
+ "scores_sha256": "fb23bd725532905c8f2ce4618e9fc006655c05dedcf308186c5fe614ec605f7e",
+ "scores": {
+  "complete": true,
+  "protocol": {
+   "panel_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "shards": 2
+  },
+  "scope": "Full8192individuals,sixattributes,seen/heldout separately",
+  "metrics": {
+   "qa:seen": {
+    "records": 24576,
+    "individuals": 4096,
+    "exact_match": 0.8982747395833335,
+    "entity_bootstrap_95": [
+     0.8945719401041667,
+     0.902020263671875
+    ],
+    "hit_cap_count": 231,
+    "per_attribute": {
+     "birth_city": {
+      "records": 4096,
+      "exact_match": 0.90185546875,
+      "hit_cap_count": 37
+     },
+     "birth_date": {
+      "records": 4096,
+      "exact_match": 0.89208984375,
+      "hit_cap_count": 46
+     },
+     "company": {
+      "records": 4096,
+      "exact_match": 0.88818359375,
+      "hit_cap_count": 21
+     },
+     "company_city": {
+      "records": 4096,
+      "exact_match": 0.900634765625,
+      "hit_cap_count": 39
+     },
+     "major": {
+      "records": 4096,
+      "exact_match": 0.90087890625,
+      "hit_cap_count": 55
+     },
+     "university": {
+      "records": 4096,
+      "exact_match": 0.906005859375,
+      "hit_cap_count": 33
+     }
+    }
+   },
+   "qa:heldout": {
+    "records": 24576,
+    "individuals": 4096,
+    "exact_match": 0.6064453125,
+    "entity_bootstrap_95": [
+     0.6005442301432291,
+     0.6126312255859375
+    ],
+    "hit_cap_count": 245,
+    "per_attribute": {
+     "birth_city": {
+      "records": 4096,
+      "exact_match": 0.607421875,
+      "hit_cap_count": 51
+     },
+     "birth_date": {
+      "records": 4096,
+      "exact_match": 0.600341796875,
+      "hit_cap_count": 36
+     },
+     "company": {
+      "records": 4096,
+      "exact_match": 0.607177734375,
+      "hit_cap_count": 38
+     },
+     "company_city": {
+      "records": 4096,
+      "exact_match": 0.609619140625,
+      "hit_cap_count": 42
+     },
+     "major": {
+      "records": 4096,
+      "exact_match": 0.613525390625,
+      "hit_cap_count": 44
+     },
+     "university": {
+      "records": 4096,
+      "exact_match": 0.6005859375,
+      "hit_cap_count": 34
+     }
+    }
+   }
+  },
+  "bootstrap": {
+   "unit": "individual",
+   "replicates": 1000,
+   "seed": 20261010
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "hash1000": {
+  "coverage": 0.9371633752244165,
+  "covered_tokens": 1044,
+  "input_tokens": 1114,
+  "rows": 961,
+  "spec_sha256": "16a9d2244e6c0ee8474a229460b4619decb78d5abb7696f55986af01fc946d85"
+ },
+ "hash32768_spec_sha256": "5e2cae7e0fc30e654b230827aa5d5d172a80ea122f443311a5897f3e3b6e17ea",
+ "k1000-F": {
+  "entries": 1000,
+  "statistics": "f0f7a29e5a93fd3bededd7708725b2ae8b0f14d0d3d6f31c25440decedc583e4",
+  "vocabulary": "c8377e6b23ccd1154dcb2f917ddf7ba7b6e4caa191b1e1e1e9791ac0f21ff3c7"
+ },
+ "k1000-L": {
+  "entries": 1000,
+  "statistics": "fec934562dfa7d4c8c789bd7bdf92253acd841d85a92eb72bf320c91245bb1da",
+  "vocabulary": "3b273c703a8257cf808f97bd06b025c26e0461be65223dc8733dc407da3d1bfb"
+ },
+ "k1000-R": {
+  "entries": 1000,
+  "statistics": "06c7cafe42f01934a81116947e19bcd1fdf8ecf97b8e8df94581dc1560b506f0",
+  "vocabulary": "302458a282ab92725a4e15ba3f3314ea92098b26e02858330433b4aa214fc1c9"
+ },
+ "k40-F": {
+  "entries": 40,
+  "statistics": "fbd2ce207008b18ae5e3973c5bed54bf9789b67861df711e54ffafa232a5861c",
+  "vocabulary": "27aa2873596ee2b7d2844a33a98b8e7fb6c10ea4d6dee7f88558128f63238751"
+ },
+ "k40-L": {
+  "entries": 40,
+  "statistics": "16a7110a6ed392c7b2abb97bbf5838bd7d80d7bffea034eba7533a3f891eb9b1",
+  "vocabulary": "11ebd0a1b9010b97a33a8757a7f0a483f918432991950a3630541a22eade71d9"
+ },
+ "k40-R": {
+  "entries": 40,
+  "statistics": "2d346d44c77072921222f55de85b05ab0dcad99f4130e1a0a9e58644274918b7",
+  "vocabulary": "ae02e6ad7fe59f0969413634f24f7dc51b1448092f4965fcd3639b7b66180b2e"
+ },
+ "k5-F": {
+  "entries": 5,
+  "statistics": "1dcd18c386ea27e11ce2cbda58bc82df8974ea0bc4cbc949da0ef4c788ad1364",
+  "vocabulary": "5e71ed08899a461c7f461ce54a9ff84962bd46316f950d671a990895f484ac61"
+ },
+ "k5-L": {
+  "entries": 5,
+  "statistics": "b9bd6c8d1e82608d0141333f8ada090634d7d16f3faa9b4c8882c393cf5eb48b",
+  "vocabulary": "cd1736a9af8ab013708ebb2173309e973e7454db613d0dd7ea1c0f25b7d1edc3"
+ },
+ "k5-R": {
+  "entries": 5,
+  "statistics": "46db71fabfdec06272e2491b8e1921a1234960bbf6cd81026ffc14e0e4674c24",
+  "vocabulary": "ae54207c003ba7101399718bfc652d8249277ee1e31823d08bd5a8d8f6bdfc98"
+ },
+ "statistics": {
+  "distinct_keys": 2010,
+  "eligible_keys_at_min_count": 1799,
+  "emitted_records": 67,
+  "excluded_special_keys": 211,
+  "unique_units": 60,
+  "zero_score_keys": 0
+ }
+}

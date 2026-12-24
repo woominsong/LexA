@@ -1,0 +1,38 @@
+{
+  "method": "lexa",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "seed": 42,
+  "data": "data/wikidyk/stream/train.jsonl",
+  "validation_data": "data/wikidyk/stream/dev.jsonl",
+  "max_length": 256,
+  "global_batch": 64,
+  "micro_batch": 64,
+  "max_microbatch_tokens": 16384,
+  "activation_checkpointing": false,
+  "epochs": 10,
+  "steps": 17600,
+  "dense_lr": 0.0003,
+  "validation": {
+    "interval_steps": 440,
+    "batch_size": 64,
+    "max_batch_tokens": 16384
+  },
+  "eval_snapshot_steps": [5280, 17600],
+  "attention_implementation": "flash_attention_2",
+  "bank": "data/wikidyk/stream/banks/k262144-o3-L.json",
+  "capacity": 262144,
+  "rank": 16,
+  "bank_lr": 0.003,
+  "lexical_storage": "device",
+  "token_canonicalization": {
+    "version": "token-canonical-lower-ws-v1",
+    "map_path": "data/wikidyk/maps/token-canonical-lower-ws-v1.json",
+    "map_sha256": "42894454f68855b5f4a6d65d8cf288ca145ac83866a4ba908895a7929af0134d"
+  },
+  "eval": {
+    "data": "data/wikidyk/base/eval/full.jsonl",
+    "shards": 1,
+    "batch_size": 384
+  }
+}

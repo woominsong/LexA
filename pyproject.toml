@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexa"
+version = "1.0.0"
+description = "Lexical adapters for causal language models"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.10"]
+
+[project.optional-dependencies]
+examples = ["transformers>=5.3,<6"]
+test = ["pytest>=8", "transformers>=5.3,<6"]
+cuda = ["triton>=3.6,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
